@@ -1165,6 +1165,16 @@ const allArticles = [
     readTime: '22 min read',
     tag: 'A STOCK',
   },
+  {
+    id: 127,
+    slug: 'asuggestion-20261130',
+    title: '2026-11-30 A股盘后分析',
+    excerpt:
+      '今日：政策底第二腿成立，但这是换口袋不是普涨——光模块被特大单净卖出、设备与替代链接力，指数向上而资金向下；持有不追，等两融余额跟上。',
+    date: '2026-11-30',
+    readTime: '22 min read',
+    tag: 'A STOCK',
+  },
 ];
 
 // `articles` exposes only non-hidden items. Every consumer (home, articles list,

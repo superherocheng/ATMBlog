@@ -1175,6 +1175,16 @@ const allArticles = [
     readTime: '22 min read',
     tag: 'A STOCK',
   },
+  {
+    id: 128,
+    slug: 'asuggestion-20261201',
+    title: '2026-12-01 A股盘后分析',
+    excerpt:
+      '今日：杠杆打满的第二天没有接力，缩量退潮、高位科技集体兑现；指数只是回踩不是失守，持有不追，等杠杆头寸出清。',
+    date: '2026-12-01',
+    readTime: '22 min read',
+    tag: 'A STOCK',
+  },
 ];
 
 // `articles` exposes only non-hidden items. Every consumer (home, articles list,

@@ -1185,6 +1185,16 @@ const allArticles = [
     readTime: '22 min read',
     tag: 'A STOCK',
   },
+  {
+    id: 129,
+    slug: 'asuggestion-20261202',
+    title: '2026-12-02 A股盘后分析',
+    excerpt:
+      '今日：标签失效——「光模块」裂成两半，海外链三日被卖 105 亿、国内链净买 24 亿；缩量修复不是放量确认，持有不追。',
+    date: '2026-12-02',
+    readTime: '22 min read',
+    tag: 'A STOCK',
+  },
 ];
 
 // `articles` exposes only non-hidden items. Every consumer (home, articles list,

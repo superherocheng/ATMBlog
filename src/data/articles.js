@@ -1195,6 +1195,16 @@ const allArticles = [
     readTime: '22 min read',
     tag: 'A STOCK',
   },
+  {
+    id: 130,
+    slug: 'asuggestion-20261203',
+    title: '2026-12-03 A股盘后分析',
+    excerpt:
+      '今日：缩量退潮——成交四天掉三成、跌破 1.7 万亿，AI 硬件被抽干，涨停全去了化工和量子；最便宜的一档集体失去执行资格，这轮反弹先按结束处理。',
+    date: '2026-12-03',
+    readTime: '22 min read',
+    tag: 'A STOCK',
+  },
 ];
 
 // `articles` exposes only non-hidden items. Every consumer (home, articles list,

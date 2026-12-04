@@ -1205,6 +1205,16 @@ const allArticles = [
     readTime: '22 min read',
     tag: 'A STOCK',
   },
+  {
+    id: 131,
+    slug: 'asuggestion-20261204',
+    title: '2026-12-04 A股盘后分析',
+    excerpt:
+      '今日：外部利好失效日——隔夜费半大涨没换来一根阳线，OpenAI 营收熄火让全球 AI 同步重估；最便宜的一档反而跌得最狠，这轮反弹已经结束。',
+    date: '2026-12-04',
+    readTime: '22 min read',
+    tag: 'A STOCK',
+  },
 ];
 
 // `articles` exposes only non-hidden items. Every consumer (home, articles list,
